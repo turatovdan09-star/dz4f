@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Leon",
+    "occupation": "Legendary Assassin",
+    "age": 13,
+    "person_photo": "https://static.wikia.nocookie.net/brawlstars/images/1/18/Spike_Skin-Default.png/revision/latest"
+  },
+  {
+    "name": "Spike",
+    "occupation": "Legendary Sharpshooter",
+    "age": 10,
+    "person_photo": "https://static.wikia.nocookie.net/brawlstars/images/1/18/Spike_Skin-Default.png/revision/latest"
+  },
+  {
+    "name": "Crow",
+    "occupation": "Toxic Assassin",
+    "age": 15,
+    "person_photo": "https://static.wikia.nocookie.net/brawlstars/images/1/18/Spike_Skin-Default.png/revision/latest"
+  }
+]
